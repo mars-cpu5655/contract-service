@@ -18,3 +18,24 @@
 .floating-application{position:fixed;right:26px;bottom:26px;z-index:50;display:flex;align-items:center;gap:11px;padding:15px 20px;background:#d5a928;color:#202820;font-size:12px;font-weight:900;letter-spacing:.35px;box-shadow:0 8px 28px rgba(0,0,0,.24);transition:.2s;text-transform:uppercase}.floating-application:hover{background:#f0d16e;transform:translateY(-3px)}.floating-application-icon{display:grid;place-items:center;width:25px;height:25px;border:1px solid rgba(32,40,32,.7);border-radius:50%;font-size:14px}
 @media(max-width:1000px){.site-header{padding:0 4vw}.nav{gap:12px;font-size:10px}.header-phone{display:none}.hero{padding:70px 7vw}.section-wrap{padding:70px 7vw}.quick-facts{padding:0 4vw}.feature-grid{grid-template-columns:repeat(2,1fr)}.footer{padding-left:7vw;padding-right:7vw}}
 @media(max-width:700px){.site-header{height:70px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:14px 7vw 22px;flex-direction:column;gap:4px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a{padding:10px 0}.brand{font-size:10px}.hero{min-height:620px;padding:55px 7vw;align-items:flex-end;background-position:58% center}.hero h1{font-size:53px;letter-spacing:-2px}.hero-lead{font-size:14px}.hero-stamp{display:none}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.quick-facts{grid-template-columns:1fr 1fr;padding:0 5vw}.quick-facts div{padding:17px 10px;border-bottom:1px solid #495046}.quick-facts span{font-size:9px}.intro,.content-layout,.contact-page{grid-template-columns:1fr;gap:25px}.section-wrap{padding:56px 7vw}.section-heading{display:block}.section-heading>p{margin-top:14px}.feature-grid{grid-template-columns:1fr}.feature{min-height:165px}.process-grid{grid-template-columns:1fr}.quote-inner{padding:45px 7vw;display:block}.quote-inner .btn{margin-top:10px}.contact-strip{display:block}.contact-actions{align-items:flex-start;flex-direction:column;margin-top:20px}.big-phone{display:inline-block;font-size:29px}.footer-top{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.page-hero{padding:65px 7vw}.page-hero h1{font-size:47px;letter-spacing:-1.8px}.direction-list article{grid-template-columns:38px 1fr 20px;gap:12px}.direction-list h3{font-size:16px}.contact-card{padding:28px 22px}.contact-card h2{font-size:30px;white-space:normal}.application-section{padding:56px 7vw}.application-form{grid-template-columns:1fr;padding:22px 18px;gap:17px}.form-wide{grid-column:1}.application-form .consent{grid-column:1}.floating-application{right:14px;bottom:14px;left:14px;justify-content:center;padding:15px 18px}}
+
+/* Payments information section */
+.payments{background:#eef0e9}
+.payment-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.payment-card{background:#fff;border:1px solid #dfe2d8;padding:26px 23px;min-height:270px;position:relative;overflow:hidden}
+.payment-card:after{content:'';position:absolute;right:-28px;bottom:-45px;width:130px;height:130px;border:1px solid #e8e4d3;border-radius:50%}
+.payment-main{background:#252e25;color:#fff;border-color:#252e25}
+.payment-label{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;color:#9b791d}
+.payment-main .payment-label{color:#e4bd4c}
+.payment-symbol{font-size:34px;font-weight:800;color:#a27c1b;margin:25px 0 15px}
+.payment-main .payment-symbol{color:#e4bd4c}
+.payment-card h3{font-size:16px;line-height:1.35;font-weight:900;text-transform:uppercase;margin:0 0 12px}
+.payment-card p{font-size:12px;line-height:1.8;color:#687064;margin:0}
+.payment-main p{color:#d0d5cb}
+.payment-warning{margin-top:20px;padding:20px 24px;background:#fff;border-left:3px solid #d5a928;font-size:12px;line-height:1.85;color:#596154}
+.payment-warning b{color:#202820}
+.payment-links{display:flex;gap:25px;flex-wrap:wrap;margin-top:22px}
+.payment-links a{font-size:11px;font-weight:800;color:#776018;text-decoration:underline;text-underline-offset:4px}
+.payment-links a:hover{color:#202820}
+@media(max-width:1000px){.payment-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.payment-grid{grid-template-columns:1fr}.payment-card{min-height:220px}.payment-links{flex-direction:column;gap:14px}}
