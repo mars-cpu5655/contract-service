@@ -7,3 +7,12 @@ if (toggle && nav) {
     toggle.textContent = open ? '×' : '☰';
   });
 }
+
+
+// Floating application shortcut on every page
+const applicationButton = document.createElement('a');
+applicationButton.className = 'floating-application';
+applicationButton.href = 'contacts.html#application-form';
+applicationButton.innerHTML = '<span class="floating-application-icon">✉</span><span>Отправить анкету</span>';
+applicationButton.setAttribute('aria-label', 'Перейти к анкете и отправить заявку');
+document.body.appendChild(applicationButton);
